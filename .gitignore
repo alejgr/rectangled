@@ -22,6 +22,8 @@ Pods
 /*.gcno
 
 ## Build products
+/.build/
+/.swiftpm/
 build/
 *.o
 *.LinkFileList

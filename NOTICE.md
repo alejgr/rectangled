@@ -1,0 +1,28 @@
+# Third-party notices
+
+The rectangled executable includes the following components under the MIT
+License. See [LICENSE](LICENSE) for the Rectangle and Spectacle notices.
+
+- [TOMLKit 0.6.0](https://github.com/LebJe/TOMLKit/blob/0.6.0/LICENSE) — Copyright (c) 2024 Jeff Lebrun
+- [toml++ 3.4.0](https://github.com/marzer/tomlplusplus/blob/v3.4.0/LICENSE), bundled with TOMLKit — Copyright (c) Mark Gillard <mark.gillard@outlook.com.au>
+- [UTF-8 decoder](https://bjoern.hoehrmann.de/utf-8/decoder/dfa/), adapted by toml++ — Copyright (c) 2008-2009 Bjoern Hoehrmann <bjoern@hoehrmann.de>
+
+```text
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+```

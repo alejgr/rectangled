@@ -1,0 +1,376 @@
+# rectangled configuration. Copy to ~/.config/rectangled/config.toml.
+# Read once at startup. Run make restart to apply changes.
+# This file contains all defaults for the recommended preset. Comment out shortcut
+# assignments to use another preset's defaults, or use an empty string to disable one.
+
+[general]
+# Default keyboard shortcut preset. Allowed: "recommended", "spectacle". Default: "recommended".
+preset = "recommended"
+
+[behavior]
+# How repeating a window placement changes its destination. Allowed: "halves-to-thirds", "cycle-displays", "disabled", "cycle-displays-and-thirds", "repeat-on-next-display", "cycle-quadrants", "opposite-side". Default: "halves-to-thirds".
+subsequent_execution = "halves-to-thirds"
+# Also allow centered halves to cycle outside the normal resize modes. Allowed: true or false. Default: false.
+center_half_cycles = false
+# Resize along the axis when moving a window to an edge. Allowed: true or false. Default: false.
+resize_on_directional_move = false
+# Preserve the other axis when combining half placements. Allowed: true or false. Default: false.
+halves_preserve_other_axis_size = false
+# Center a window along the edge to which it is moved. Allowed: true or false. Default: true.
+centered_directional_move = true
+# Repeat maximize or almost-maximize to restore the prior size. Allowed: true or false. Default: false.
+repeated_maximize_restores_previous = false
+# Move the pointer to the center of the resulting window. Allowed: true or false. Default: false.
+move_cursor = false
+# Maximize an already maximized window on the destination display. Allowed: true or false. Default: true.
+auto_maximize_on_display_change = true
+# Try to replay the previous placement on the destination display. Allowed: true or false. Default: false.
+attempt_match_on_next_prev_display = false
+# Order displays by horizontal center instead of rows. Allowed: true or false. Default: false.
+screens_ordered_by_x = false
+# Alignment of a window that cannot reach the requested size. Allowed: "edges-and-corners", "corners", "centered", "leading-corner". Default: "edges-and-corners".
+move_fixed_size_to_edge = "edges-and-corners"
+# Offset windows landing on an occupied placement. Allowed: true or false. Default: false.
+cycling_overlap_offset = false
+# Overlap offset in points per step. Allowed: number 0.0–10000.0. Default: 11.0.
+cycling_overlap_offset_size = 11.0
+# Maximum overlap offset steps. Allowed: integer 0–5. Default: 1.
+cycling_overlap_max_cascade = 1
+# Handling of applications' Accessibility Enhanced UI during placement. Allowed: "auto", "restore", "disable", "disable-always". Default: "auto".
+enhanced_ui = "auto"
+
+[sizes]
+# Visible display width fraction for almost-maximize. Allowed: number 1e-06–1.0. Default: 0.9.
+almost_maximize_width = 0.9
+# Visible display height fraction for almost-maximize. Allowed: number 1e-06–1.0. Default: 0.9.
+almost_maximize_height = 0.9
+# Minimum width fraction when shrinking. Zero uses the app's minimum. Allowed: number 0.0–1.0. Default: 0.25.
+minimum_window_width = 0.25
+# Minimum height fraction when shrinking. Zero uses the app's minimum. Allowed: number 0.0–1.0. Default: 0.25.
+minimum_window_height = 0.25
+# Size change in points per press. Allowed: number 1e-06–10000.0. Default: 30.0.
+size_offset = 30.0
+# Keep a window's anchored screen edges when resizing. Allowed: true or false. Default: true.
+curtain_change_size = true
+# Allow Smaller to shorten a full-height window. Allowed: true or false. Default: false.
+smaller_shrinks_maximized_height = false
+# Width for specified. Values up to 1 are a fraction, larger values are points. Allowed: number 1e-06–10000.0. Default: unset.
+# specified_width = 1680.0
+# Height for specified. Values up to 1 are a fraction, larger values are points. Allowed: number 1e-06–10000.0. Default: unset.
+# specified_height = 1050.0
+# Stage Manager strip width. Values below 1 are a display fraction. Allowed: number 0.0–10000.0. Default: 190.0.
+stage_size = 190.0
+# Also reserve space for Stage Manager when centering. Allowed: true or false. Default: false.
+always_account_for_stage = false
+
+[gaps]
+# Gap in points between adjacent placements. Allowed: number 0.0–10000.0. Default: 0.0.
+window = 0.0
+# Top screen margin in points. Allowed: number 0.0–10000.0. Default: 0.0.
+screen_edge_top = 0.0
+# Bottom screen margin in points. Allowed: number 0.0–10000.0. Default: 0.0.
+screen_edge_bottom = 0.0
+# Left screen margin in points. Allowed: number 0.0–10000.0. Default: 0.0.
+screen_edge_left = 0.0
+# Right screen margin in points. Allowed: number 0.0–10000.0. Default: 0.0.
+screen_edge_right = 0.0
+# Override the top margin on displays with a notch. Allowed: number 0.0–10000.0. Default: unset.
+# screen_edge_top_notch = 5.0
+# Apply screen margins only on the primary display. Allowed: true or false. Default: false.
+screen_edge_main_screen_only = false
+# Apply window gaps to maximize. Allowed: true or false. Default: true.
+apply_to_maximize = true
+# Apply vertical window gaps to maximize-height. Allowed: true or false. Default: true.
+apply_to_maximize_height = true
+# Reclaim the menu bar reservation when calculating the visible area. Allowed: true or false. Default: false.
+ignore_menu_bar = false
+
+[ignore]
+# Disable shortcuts while one of these applications is frontmost. Allowed: array of nonempty bundle IDs. Default: [].
+apps = []
+
+[shortcuts]
+# Each key is a window action. Modifiers: ctrl, opt (alt), cmd, shift, fn.
+# Use Control or Command and a letter, digit, arrow, F-key or named key.
+# Place the focused window in the left half of the display. Default: "ctrl+opt+left".
+left-half = "ctrl+opt+left"
+# Place the focused window in the right half of the display. Default: "ctrl+opt+right".
+right-half = "ctrl+opt+right"
+# Place the focused window in the center half of the display. Default: "".
+center-half = ""
+# Place the focused window in the top half of the display. Default: "ctrl+opt+up".
+top-half = "ctrl+opt+up"
+# Place the focused window in the bottom half of the display. Default: "ctrl+opt+down".
+bottom-half = "ctrl+opt+down"
+# Place the focused window in the top left of the display. Default: "ctrl+opt+u".
+top-left = "ctrl+opt+u"
+# Place the focused window in the top right of the display. Default: "ctrl+opt+i".
+top-right = "ctrl+opt+i"
+# Place the focused window in the bottom left of the display. Default: "ctrl+opt+j".
+bottom-left = "ctrl+opt+j"
+# Place the focused window in the bottom right of the display. Default: "ctrl+opt+k".
+bottom-right = "ctrl+opt+k"
+# Place the focused window in the first third of the display. Default: "ctrl+opt+d".
+first-third = "ctrl+opt+d"
+# Place the focused window in the center third of the display. Default: "ctrl+opt+f".
+center-third = "ctrl+opt+f"
+# Place the focused window in the last third of the display. Default: "ctrl+opt+g".
+last-third = "ctrl+opt+g"
+# Place the focused window in the first two thirds of the display. Default: "ctrl+opt+e".
+first-two-thirds = "ctrl+opt+e"
+# Place the focused window in the center two thirds of the display. Default: "ctrl+opt+r".
+center-two-thirds = "ctrl+opt+r"
+# Place the focused window in the last two thirds of the display. Default: "ctrl+opt+t".
+last-two-thirds = "ctrl+opt+t"
+# Place the focused window in the top vertical third of the display. Default: "".
+top-vertical-third = ""
+# Place the focused window in the middle vertical third of the display. Default: "".
+middle-vertical-third = ""
+# Place the focused window in the bottom vertical third of the display. Default: "".
+bottom-vertical-third = ""
+# Place the focused window in the top vertical two thirds of the display. Default: "".
+top-vertical-two-thirds = ""
+# Place the focused window in the bottom vertical two thirds of the display. Default: "".
+bottom-vertical-two-thirds = ""
+# Maximize the focused window. Default: "ctrl+opt+return".
+maximize = "ctrl+opt+return"
+# Center the focused window at the fractions in [sizes]. Default: "".
+almost-maximize = ""
+# Maximize the focused window's height. Default: "ctrl+opt+shift+up".
+maximize-height = "ctrl+opt+shift+up"
+# Make the focused window larger on both axes. Default: "ctrl+opt+equal".
+larger = "ctrl+opt+equal"
+# Make the focused window smaller on both axes. Default: "ctrl+opt+minus".
+smaller = "ctrl+opt+minus"
+# Increase the focused window's width. Default: "".
+larger-width = ""
+# Decrease the focused window's width. Default: "".
+smaller-width = ""
+# Increase the focused window's height. Default: "".
+larger-height = ""
+# Decrease the focused window's height. Default: "".
+smaller-height = ""
+# Center the focused window. Default: "ctrl+opt+c".
+center = "ctrl+opt+c"
+# Center the focused window slightly above the vertical midpoint. Default: "".
+center-prominently = ""
+# Restore the focused window to its last manually positioned frame. Default: "ctrl+opt+backspace".
+restore = "ctrl+opt+backspace"
+# Move the focused window to the next display. Default: "ctrl+opt+cmd+right".
+next-display = "ctrl+opt+cmd+right"
+# Move the focused window to the previous display. Default: "ctrl+opt+cmd+left".
+previous-display = "ctrl+opt+cmd+left"
+# Move the focused window to the left edge. Default: "".
+move-left = ""
+# Move the focused window to the right edge. Default: "".
+move-right = ""
+# Move the focused window to the up edge. Default: "".
+move-up = ""
+# Move the focused window to the down edge. Default: "".
+move-down = ""
+# Place the focused window in the first fourth of the display. Default: "".
+first-fourth = ""
+# Place the focused window in the second fourth of the display. Default: "".
+second-fourth = ""
+# Place the focused window in the third fourth of the display. Default: "".
+third-fourth = ""
+# Place the focused window in the last fourth of the display. Default: "".
+last-fourth = ""
+# Place the focused window in the first three fourths of the display. Default: "".
+first-three-fourths = ""
+# Place the focused window in the center three fourths of the display. Default: "".
+center-three-fourths = ""
+# Place the focused window in the last three fourths of the display. Default: "".
+last-three-fourths = ""
+# Place the focused window in the top left sixth of the display. Default: "".
+top-left-sixth = ""
+# Place the focused window in the top center sixth of the display. Default: "".
+top-center-sixth = ""
+# Place the focused window in the top right sixth of the display. Default: "".
+top-right-sixth = ""
+# Place the focused window in the bottom left sixth of the display. Default: "".
+bottom-left-sixth = ""
+# Place the focused window in the bottom center sixth of the display. Default: "".
+bottom-center-sixth = ""
+# Place the focused window in the bottom right sixth of the display. Default: "".
+bottom-right-sixth = ""
+# Center the focused window using the dimensions in [sizes]. Default: "".
+specified = ""
+# Mirror visible windows horizontally on the current display. Default: "".
+reverse-all = ""
+# Place the focused window in the top left third of the display. Default: "".
+top-left-third = ""
+# Place the focused window in the top right third of the display. Default: "".
+top-right-third = ""
+# Place the focused window in the bottom left third of the display. Default: "".
+bottom-left-third = ""
+# Place the focused window in the bottom right third of the display. Default: "".
+bottom-right-third = ""
+# Place the focused window in the top left eighth of the display. Default: "".
+top-left-eighth = ""
+# Place the focused window in the top center left eighth of the display. Default: "".
+top-center-left-eighth = ""
+# Place the focused window in the top center right eighth of the display. Default: "".
+top-center-right-eighth = ""
+# Place the focused window in the top right eighth of the display. Default: "".
+top-right-eighth = ""
+# Place the focused window in the bottom left eighth of the display. Default: "".
+bottom-left-eighth = ""
+# Place the focused window in the bottom center left eighth of the display. Default: "".
+bottom-center-left-eighth = ""
+# Place the focused window in the bottom center right eighth of the display. Default: "".
+bottom-center-right-eighth = ""
+# Place the focused window in the bottom right eighth of the display. Default: "".
+bottom-right-eighth = ""
+# Place the focused window in the first vertical eighth of the display. Default: "".
+first-vertical-eighth = ""
+# Place the focused window in the second vertical eighth of the display. Default: "".
+second-vertical-eighth = ""
+# Place the focused window in the third vertical eighth of the display. Default: "".
+third-vertical-eighth = ""
+# Place the focused window in the fourth vertical eighth of the display. Default: "".
+fourth-vertical-eighth = ""
+# Place the focused window in the fifth vertical eighth of the display. Default: "".
+fifth-vertical-eighth = ""
+# Place the focused window in the sixth vertical eighth of the display. Default: "".
+sixth-vertical-eighth = ""
+# Place the focused window in the seventh vertical eighth of the display. Default: "".
+seventh-vertical-eighth = ""
+# Place the focused window in the last vertical eighth of the display. Default: "".
+last-vertical-eighth = ""
+# Place the focused window in the first vertical sixth of the display. Default: "".
+first-vertical-sixth = ""
+# Place the focused window in the second vertical sixth of the display. Default: "".
+second-vertical-sixth = ""
+# Place the focused window in the third vertical sixth of the display. Default: "".
+third-vertical-sixth = ""
+# Place the focused window in the fourth vertical sixth of the display. Default: "".
+fourth-vertical-sixth = ""
+# Place the focused window in the fifth vertical sixth of the display. Default: "".
+fifth-vertical-sixth = ""
+# Place the focused window in the last vertical sixth of the display. Default: "".
+last-vertical-sixth = ""
+# Place the focused window in the top left ninth of the display. Default: "".
+top-left-ninth = ""
+# Place the focused window in the top center ninth of the display. Default: "".
+top-center-ninth = ""
+# Place the focused window in the top right ninth of the display. Default: "".
+top-right-ninth = ""
+# Place the focused window in the middle left ninth of the display. Default: "".
+middle-left-ninth = ""
+# Place the focused window in the middle center ninth of the display. Default: "".
+middle-center-ninth = ""
+# Place the focused window in the middle right ninth of the display. Default: "".
+middle-right-ninth = ""
+# Place the focused window in the bottom left ninth of the display. Default: "".
+bottom-left-ninth = ""
+# Place the focused window in the bottom center ninth of the display. Default: "".
+bottom-center-ninth = ""
+# Place the focused window in the bottom right ninth of the display. Default: "".
+bottom-right-ninth = ""
+# Place the focused window in the top left twelfth of the display. Default: "".
+top-left-twelfth = ""
+# Place the focused window in the top center left twelfth of the display. Default: "".
+top-center-left-twelfth = ""
+# Place the focused window in the top center right twelfth of the display. Default: "".
+top-center-right-twelfth = ""
+# Place the focused window in the top right twelfth of the display. Default: "".
+top-right-twelfth = ""
+# Place the focused window in the middle left twelfth of the display. Default: "".
+middle-left-twelfth = ""
+# Place the focused window in the middle center left twelfth of the display. Default: "".
+middle-center-left-twelfth = ""
+# Place the focused window in the middle center right twelfth of the display. Default: "".
+middle-center-right-twelfth = ""
+# Place the focused window in the middle right twelfth of the display. Default: "".
+middle-right-twelfth = ""
+# Place the focused window in the bottom left twelfth of the display. Default: "".
+bottom-left-twelfth = ""
+# Place the focused window in the bottom center left twelfth of the display. Default: "".
+bottom-center-left-twelfth = ""
+# Place the focused window in the bottom center right twelfth of the display. Default: "".
+bottom-center-right-twelfth = ""
+# Place the focused window in the bottom right twelfth of the display. Default: "".
+bottom-right-twelfth = ""
+# Place the focused window in the top left sixteenth of the display. Default: "".
+top-left-sixteenth = ""
+# Place the focused window in the top center left sixteenth of the display. Default: "".
+top-center-left-sixteenth = ""
+# Place the focused window in the top center right sixteenth of the display. Default: "".
+top-center-right-sixteenth = ""
+# Place the focused window in the top right sixteenth of the display. Default: "".
+top-right-sixteenth = ""
+# Place the focused window in the upper middle left sixteenth of the display. Default: "".
+upper-middle-left-sixteenth = ""
+# Place the focused window in the upper middle center left sixteenth of the display. Default: "".
+upper-middle-center-left-sixteenth = ""
+# Place the focused window in the upper middle center right sixteenth of the display. Default: "".
+upper-middle-center-right-sixteenth = ""
+# Place the focused window in the upper middle right sixteenth of the display. Default: "".
+upper-middle-right-sixteenth = ""
+# Place the focused window in the lower middle left sixteenth of the display. Default: "".
+lower-middle-left-sixteenth = ""
+# Place the focused window in the lower middle center left sixteenth of the display. Default: "".
+lower-middle-center-left-sixteenth = ""
+# Place the focused window in the lower middle center right sixteenth of the display. Default: "".
+lower-middle-center-right-sixteenth = ""
+# Place the focused window in the lower middle right sixteenth of the display. Default: "".
+lower-middle-right-sixteenth = ""
+# Place the focused window in the bottom left sixteenth of the display. Default: "".
+bottom-left-sixteenth = ""
+# Place the focused window in the bottom center left sixteenth of the display. Default: "".
+bottom-center-left-sixteenth = ""
+# Place the focused window in the bottom center right sixteenth of the display. Default: "".
+bottom-center-right-sixteenth = ""
+# Place the focused window in the bottom right sixteenth of the display. Default: "".
+bottom-right-sixteenth = ""
+# Resize the focused window with double height up. Default: "".
+double-height-up = ""
+# Resize the focused window with double height down. Default: "".
+double-height-down = ""
+# Resize the focused window with double width left. Default: "".
+double-width-left = ""
+# Resize the focused window with double width right. Default: "".
+double-width-right = ""
+# Resize the focused window with halve height up. Default: "".
+halve-height-up = ""
+# Resize the focused window with halve height down. Default: "".
+halve-height-down = ""
+# Resize the focused window with halve width left. Default: "".
+halve-width-left = ""
+# Resize the focused window with halve width right. Default: "".
+halve-width-right = ""
+# Tile visible windows on the current display into a grid. Default: "".
+tile-all = ""
+# Tile visible windows on the current display in rows. Default: "".
+tile-rows = ""
+# Tile visible windows on the current display in columns. Default: "".
+tile-columns = ""
+# Cascade visible windows on the current display. Default: "".
+cascade-all = ""
+# Cascade the frontmost app's windows on the current display. Default: "".
+cascade-active-app = ""
+# Tile the frontmost app's windows on the current display. Default: "".
+tile-active-app = ""
+# Move the focused window to display one. Default: "".
+display-one = ""
+# Move the focused window to display two. Default: "".
+display-two = ""
+# Move the focused window to display three. Default: "".
+display-three = ""
+# Move the focused window to display four. Default: "".
+display-four = ""
+# Move the focused window to display five. Default: "".
+display-five = ""
+# Move the focused window to display six. Default: "".
+display-six = ""
+# Move the focused window to display seven. Default: "".
+display-seven = ""
+# Move the focused window to display eight. Default: "".
+display-eight = ""
+# Move the focused window to display nine. Default: "".
+display-nine = ""
+# Raise the next window stacked with the focused window. Default: "".
+cycle-stacked-windows = ""
+# Raise the previous window stacked with the focused window. Default: "".
+cycle-stacked-windows-backward = ""

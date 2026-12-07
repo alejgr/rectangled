@@ -1,0 +1,11 @@
+[sizes]
+almost_maximize_height = 2
+minimum_window_width = "wide"
+size_offset = 50
+unexpected = true
+
+[shortcuts]
+left-half = "ctrl+alt+left"
+right-half = "opt+ctrl+left"
+center = "ctrl+ctrl+c"
+unknown-action = "ctrl+opt+x"
